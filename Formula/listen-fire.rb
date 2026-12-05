@@ -1,7 +1,7 @@
 class ListenFire < Formula
   desc "Listen-Fire: the movement language and its local runner"
   homepage "https://github.com/listen-fire/listen-fire"
-  version "0.16.4"
+  version "0.16.5"
   license "Apache-2.0"
 
   # The built-in modules are TypeScript and need Node once a system is connected.
@@ -9,23 +9,23 @@ class ListenFire < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.16.4/lf-v0.16.4-aarch64-apple-darwin.tar.gz"
-      sha256 "2ad24ad36ea243c73194e2bbc6ccb12d347cb3bfdad7cfb29de0139272ff7b61"
+      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.16.5/lf-v0.16.5-aarch64-apple-darwin.tar.gz"
+      sha256 "fcae67a79b25695dc227186b2d0f3ae57f5c7954983ca7a18582f1182d68b453"
     end
     on_intel do
-      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.16.4/lf-v0.16.4-x86_64-apple-darwin.tar.gz"
-      sha256 "a62d8b58f2453b909d142c3d0df0c952ef61f18fbd58fa578006cc742af70842"
+      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.16.5/lf-v0.16.5-x86_64-apple-darwin.tar.gz"
+      sha256 "7d4dacce459eb8903fb644df7ff157627cf66a3d4a47c2ef2a3e8c21bc23e00c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.16.4/lf-v0.16.4-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a4e5597ecf859f59ed1edf0d3c8d8f7042dfad703d88d8a63f602d08fe9bceed"
+      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.16.5/lf-v0.16.5-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "5f24a4f2af1e02991acd649b09e45695a2163c9ac00e934e146951f32f4c7d10"
     end
     on_intel do
-      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.16.4/lf-v0.16.4-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "4518da2a3c52764eb8eb54dedf0e8e0efaa46d465c77db2d13aa226a288c84f6"
+      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.16.5/lf-v0.16.5-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5b39ec0df71e34296eea8d48502334522e40339b18ba7ac22b24e0a2f82a9ea1"
     end
   end
 
