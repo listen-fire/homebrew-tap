@@ -1,31 +1,31 @@
 class ListenFire < Formula
   desc "Listen-Fire: the movement language and its local runner"
   homepage "https://github.com/listen-fire/listen-fire"
-  version "0.17.2"
+  version "0.18.0"
   license "Apache-2.0"
 
-  # The built-in modules are TypeScript and need Node once a system is connected.
+  # The web plugins are TypeScript and need Node.
   depends_on "node"
 
   on_macos do
     on_arm do
-      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.17.2/lf-v0.17.2-aarch64-apple-darwin.tar.gz"
-      sha256 "64c5a284dfa8fa8fc759c794d60b5ce7bb7f657b665f07e267db336917cecbd0"
+      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.18.0/lf-v0.18.0-aarch64-apple-darwin.tar.gz"
+      sha256 "3a9d9464b0a09318f06229fed2b3e1a549459ccc94afea806933355802624935"
     end
     on_intel do
-      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.17.2/lf-v0.17.2-x86_64-apple-darwin.tar.gz"
-      sha256 "bc96a09514b79875b00ff1a4486279be1516fba41f41048dfb0cc1a306439221"
+      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.18.0/lf-v0.18.0-x86_64-apple-darwin.tar.gz"
+      sha256 "deeac23ee65ab6a258e51824f7bb7cdd4dc1559d696ebbed0c6d2611343d0f2b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.17.2/lf-v0.17.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "4f2f040c244d2198dbf6e6e6e3df8470ab738a8f07fe4c13aead4cd5b24ae25e"
+      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.18.0/lf-v0.18.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "5ea8a1bd481e56b51e9b711de4bedf87280080e138215ffdd7ca23413bfaf131"
     end
     on_intel do
-      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.17.2/lf-v0.17.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "2e750c2839c33096e5d69ebbe2d47473cda0ffc6fbe78623263361e9f7fb35de"
+      url "https://github.com/listen-fire/listen-fire/releases/download/lf-v0.18.0/lf-v0.18.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8dd90bb7af8577c45cb54404b3e74c83c35788049de384ed835f9187a8b255fc"
     end
   end
 
